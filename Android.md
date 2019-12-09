@@ -27,10 +27,7 @@ implementation files('libs/SmartTravelPillow.aar')
 SmartTravelPillowManage.getInstance()
         .init(context, "appId")
         .bindUser("xxxxxxxx")
-        .setLogEnabled(true)
-        .setTitleBarBgColor("#FFFF33")
-        .setTitleBarTextColor("#FF0099")
-        .setGlobalColor("#FF0099");
+        .setLogEnabled(true);
 ```
 
 *参数含义：*
@@ -40,12 +37,8 @@ context  设备上下文，必填
 appId    平台申请的，必填
 setLogEnabled   `参数:`` ``boolean`` ``默认为``false``，如需查看``LOG``设置为``true`
 bindUser  用户唯一标识，用户相关的数据通过这个值进行关联，必填
-setTitleBarBgColor  标题栏背景颜色，默认白色，16进制颜色字符串， 选填
-setTitleBarTextColor   标题栏文字颜色，默认黑色，16进制颜色字符串，选填
-setGlobalColor   全局主颜色，包括背景，底部按钮，一些报表曲线颜色，详细请参照下图：
 ```
 
-![](./assets/images/Android/screenshot02.jpg)
 错误Log：
 
 ```

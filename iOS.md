@@ -110,21 +110,6 @@ else {
 }
 ```
 
-### 外观配置
-
-SDK 页面中部分控件的外观会跟随 window 的 `tintColor`。推荐在 `application:didFinishLaunchingWithOptions:` 中设置全局颜色。
-
-
-> 使用半透明主题色
-
-tintColor 可以设置成半透明颜色，但要注意透明度不应过高，半透明背景上的文字可能会难以看清。
-同时部分文字会忽略 alpha 值以保证可读性。报告的样式也忽略 alpha。
-
-
-如果 `tintColor` 比较浅，请将 `SmartTravelPillow.isContolUsingDarkText` 设置为 `true`。
-
-除此之外，`navigationBarBackgroundColor`、`navigationBarItemColor` 和 `statusBarStyle` 属性可用于修改导航栏和状态栏样式，在进入 SDK 页面前设置即可。
-
 ### 推送
 
 在报告提交到 SDK 后台并生成完毕后，SDK 后台会给 app 的后台推送报告完成的消息。App 后台可根据需要调用 app 集成的推送服务告知用户报告可以查看。
