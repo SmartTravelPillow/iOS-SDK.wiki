@@ -1,0 +1,19 @@
+stages:
+  - depoly
+
+variables:
+  PROJECT_NAME: "smart-travel-pillow-docs"
+  DATA_PATH: "/data/smart-travel-pillow/dev-docs"
+
+doc-depoly:
+  script:
+    - gitbook build . ./public
+    - mkdir -p ${DATA_PATH}
+    - rm -rf ${DATA_PATH}
+    - cp -rf public ${DATA_PATH}
+    - chown -R www-data:www-data ${DATA_PATH}
+  only:
+    - master
+  stage: depoly
+  tags:
+    - haoyu-release
