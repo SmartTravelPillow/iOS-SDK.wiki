@@ -4,7 +4,7 @@
 
 ## 手动安装
 
-[iOS SDK下载](./assets/SDK/iOS/SmartTravelPillow.zip)
+<a href="./assets/SDK/iOS/SmartTravelPillow.zip" target="_blank">iOS SDK下载</a>
 
 下载好的 SDK 是 framework 包，将它添加进项目中
 ![](./assets/images/iOS/screenshot01.png)

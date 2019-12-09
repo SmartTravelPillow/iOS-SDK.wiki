@@ -2,8 +2,7 @@
 
 ## 资源包导入
 
-[Android SDK下载](./assets/SDK/Android/SmartTravelPillow-1.0.6.aar)
-
+<a href="./assets/SDK/Android/SmartTravelPillow-1.0.6.aar" target="_blank">Android SDK下载</a>
 
 将下载的 aar文件 复制到 app 模块下的 libs 文件中
 打开 app/build.gradle ，在 dependencies 中添加相应的包的引用 :
