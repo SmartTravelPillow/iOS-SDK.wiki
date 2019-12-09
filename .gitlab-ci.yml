@@ -9,6 +9,7 @@ doc-depoly:
   script:
     - gitbook install
     - gitbook build . ./public
+    - cp -rf assets ./public/
     - mkdir -p ${DATA_PATH}
     - rm -rf ${DATA_PATH}
     - cp -rf public ${DATA_PATH}
