@@ -7,6 +7,8 @@
 将下载的 aar文件 复制到 app 模块下的 libs 文件中
 打开 app/build.gradle ，在 dependencies 中添加相应的包的引用 :
 ```
+implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
+or
 implementation files('libs/SmartTravelPillow.aar')
 ```
 
