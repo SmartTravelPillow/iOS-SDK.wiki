@@ -111,7 +111,17 @@ com.github.bumptech.glide:glide:3.7.0
 com.github.PhilJay:MPAndroidChart:v3.1.0
 ```
 
-
+## 常见问题
+```
+1. 报Invoke-customs are only supported starting with Android O (--min-api 26)]
+   在app的build.gradle中添加如下代码
+    android {
+        compileOptions {
+            sourceCompatibility JavaVersion.VERSION_1_8
+            targetCompatibility JavaVersion.VERSION_1_8
+        }
+    }
+```
 
 
 
