@@ -2,8 +2,8 @@
 
 ## 资源包导入
 
-implementation 'com.android.support:recyclerview-v7:29.+'
-implementation 'com.android.support:cardview-v7:29.+'
+implementation 'com.android.support:recyclerview-v7:29.+' 
+implementation 'com.android.support:cardview-v7:29.+' 
 
 <a href="./assets/SDK/Android/SmartTravelPillow-1.0.6.aar" target="_blank">Android SDK下载</a>
 
