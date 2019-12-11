@@ -15,9 +15,8 @@ implementation files('libs/SmartTravelPillow.aar')
 ![](./assets/images/Android/screenshot01.png)
 
 需要引入recyclerview和cardview
-implementation 'com.android.support:recyclerview-v7:29.+' 
-implementation 'com.android.support:cardview-v7:29.+' 
-
+*  implementation 'com.android.support:recyclerview-v7:29.+' 
+*  implementation 'com.android.support:cardview-v7:29.+'
 
 ## SDK 配置
 
