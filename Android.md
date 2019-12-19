@@ -18,6 +18,10 @@ implementation files('libs/SmartTravelPillow.aar')
 *  implementation 'com.android.support:recyclerview-v7:29.+' 
 *  implementation 'com.android.support:cardview-v7:29.+'
 
+图片加载库用的是glide 4.8.0，如果项目中没有引入需要手动引入
+*  implementation 'com.github.bumptech.glide:glide:4.8.0'
+*  annotationProcessor 'com.github.bumptech.glide:compiler:4.8.0'
+
 ## SDK 配置
 
 在混淆文件proguard-rules.pro中加入如下配置即可：
