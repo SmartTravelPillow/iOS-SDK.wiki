@@ -1,5 +1,7 @@
 # Android SDK 集成说明
 
+## 最新版本 v-1.0.9
+
 ## 资源包导入
 
 <a href="./assets/SDK/Android/SmartTravelPillow-1.0.9.aar" target="_blank">Android SDK下载</a>
@@ -115,27 +117,6 @@ startActivity(new Intent(this, HealthScanningActivity.class));
 implementation ('com.xxxxx:3.0.4'){
     exclude group: 'com.squareup.okhttp3', module: 'okhttp'
 }
-```
-
-## 用到的开源库如下
-
-```
-com.jakewharton:butterknife:8.4.0
-com.jakewharton:butterknife-compiler:8.4.0
-io.reactivex.rxjava2:rxjava:2.0.5
-io.reactivex.rxjava2:rxandroid:2.0.2
-com.uber.autodispose:autodispose:0.8.0
-com.uber.autodispose:autodispose-android-archcomponents:0.8.0
-com.uber.autodispose:autodispose-android:0.8.0
-com.google.code.gson:gson:2.8.5
-com.squareup.okhttp3:okhttp:3.11.0
-com.squareup.retrofit2:retrofit:2.4.0
-com.squareup.retrofit2:adapter-rxjava2:2.4.0
-com.squareup.retrofit2:converter-gson:2.4.0
-com.dlazaro66.qrcodereaderview:qrcodereaderview:2.0.3
-com.squareup.leakcanary:leakcanary-android:1.5.4
-com.github.bumptech.glide:glide:3.7.0
-com.github.PhilJay:MPAndroidChart:v3.1.0
 ```
 
 ## 常见问题
