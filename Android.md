@@ -16,30 +16,36 @@ implementation files('libs/SmartTravelPillow.aar')
 
 ![](./assets/images/Android/screenshot01.png)
 
+```
 repositories {
     maven { url 'https://jitpack.io' }
 }
+```
 
 需要引入下面依赖
-*  implementation 'com.android.support:recyclerview-v7:29.+' 
-*  implementation 'com.android.support:cardview-v7:29.+'
-  
+```
+implementation 'com.android.support:recyclerview-v7:29.+'
+implementation 'com.android.support:cardview-v7:29.+'
+```
+
 v1.0.9+ 必须引入下面的依赖
-*  implementation 'com.google.code.gson:gson:2.8.5'
-*  implementation 'io.reactivex.rxjava2:rxjava:2.0.5'
-*  implementation 'io.reactivex.rxjava2:rxandroid:2.0.2'
-*  implementation 'com.uber.autodispose:autodispose:0.8.0'
-*  implementation 'com.uber.autodispose:autodispose-android:0.8.0'
-*  implementation 'com.uber.autodispose:autodispose-android-archcomponents:0.8.0'
-*  implementation 'com.squareup.okhttp3:okhttp:3.11.0'
-*  implementation 'com.squareup.retrofit2:retrofit:2.4.0'
-*  implementation 'com.squareup.retrofit2:adapter-rxjava2:2.4.0'
-*  implementation 'com.squareup.retrofit2:converter-gson:2.4.0'
-*  implementation 'com.tencent.bugly:crashreport:2.6.6.1'
-*  implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
-*  implementation 'com.dlazaro66.qrcodereaderview:qrcodereaderview:2.0.3'
-*  implementation 'com.github.bumptech.glide:glide:4.8.0'
-*  annotationProcessor 'com.github.bumptech.glide:compiler:4.8.0'
+```
+implementation 'com.google.code.gson:gson:2.8.5'
+implementation 'io.reactivex.rxjava2:rxjava:2.0.5'
+implementation 'io.reactivex.rxjava2:rxandroid:2.0.2'
+implementation 'com.uber.autodispose:autodispose:0.8.0'
+implementation 'com.uber.autodispose:autodispose-android:0.8.0'
+implementation 'com.uber.autodispose:autodispose-android-archcomponents:0.8.0'
+implementation 'com.squareup.okhttp3:okhttp:3.11.0'
+implementation 'com.squareup.retrofit2:retrofit:2.4.0'
+implementation 'com.squareup.retrofit2:adapter-rxjava2:2.4.0'
+implementation 'com.squareup.retrofit2:converter-gson:2.4.0'
+implementation 'com.tencent.bugly:crashreport:2.6.6.1'
+implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+implementation 'com.dlazaro66.qrcodereaderview:qrcodereaderview:2.0.3'
+implementation 'com.github.bumptech.glide:glide:4.8.0'
+annotationProcessor 'com.github.bumptech.glide:compiler:4.8.0'
+```
 
 ## SDK 配置
 
