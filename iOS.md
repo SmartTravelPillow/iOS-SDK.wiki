@@ -32,14 +32,14 @@ github "AFNetworking/AFNetworking" ~> 3.0
 
 ## 集成
 
-### 项目配置
+### 权限配置
 
 在 Info.plist 中需设置 `NSCameraUsageDescription` 、`NSBluetoothAlwaysUsageDescription` 字段。连接颈枕设备前需要调用摄像头扫码，要向用户申请摄像头权限；与颈枕设备通讯需要蓝牙权限。
 
 应用能力里，需要开启蓝牙的后台使用权限，如下图所示：
 ![Uses Bluetoolth LE accessories](./assets/images/iOS/screenshot04.png)
 
-### 编写集成代码
+### AppID 注册及初始化
 
 请在 application delegate 中注册 app id
 
@@ -54,6 +54,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     }
 }
 ```
+
+### <a name="user-id"></a>用户标识符设置
 
 在进入 SDK 页面前，需要设置当前用户的标识符
 
@@ -72,6 +74,8 @@ SmartTravelPillow.userIdentifier = "..."
 > 使用后台自增 ID。方便遍历攻击，数据安全接近裸奔。使用这种方案攻击者不需要花多高成本就能随时拖库。
 >
 > 使用用户手机号。第一不安全，针对性读取或被遍历攻击；第二是用户换手机号时数据迁移不好做。
+
+### 进入 SDK 页面
 
 进入 SDK 页面调用 `presentSDKScenes` 方法即可，示例处理：
 
@@ -136,7 +140,9 @@ SDK 页面中部分控件的外观会跟随 window 的 `tintColor`。推荐在 `
 当用户点击推送需要跳转到具体报告时，在 presentSDKScenes 方法的 options 参数中把报告 ID 传入即可：
 
 ```swift
-SmartTravelPillow.presentSDKScenes(from: ..., options: [.reportIDKey : "REPORT_STRING_ID"], complation: ...)
+SmartTravelPillow.presentSDKScenes(from: ..., options: [
+    .reportIDKey : "REPORT_STRING_ID"
+    ], complation: ...)
 ```
 
 ## 其它
@@ -144,3 +150,29 @@ SmartTravelPillow.presentSDKScenes(from: ..., options: [.reportIDKey : "REPORT_S
 SDK 支持断网工作，测量、查看本地已缓存的报告都可以在无网环境下进行，但报告的生成需要在有网情况下进行通讯。
 
 如果 SDK 的 app id 过期，测量、报告查看均将暂不可用。
+
+[更新日志](https://github.com/SmartTravelPillow/iOS-SDK/releases)。
+
+## 常见问题
+
+* 运行时报「AFNetworking not found. You must import it as a dynamic framework」异常
+
+  > 请仔细阅读[安装](#安装)部分。
+  >
+  > 如果使用 CocoaPods，必须带 `use_frameworks!`；
+  >
+  > 手动或用 Carthage，必须把 AFNetworking 以动态库引入进来。
+
+* 提示「⚠️ The user identifier length is too short, that is a security risk」
+
+  > userIdentifier 过短会严重影响安全性，请仔细阅读[用户标识符设置](#用户标识符设置)部分。
+
+* Xcode 发包时提示「IPA processing failed」
+
+  > 这个错误常见的原因是 embed 的第三方动态库包含模拟器架构，需要在拷贝 framework 时用脚本去除。
+  >
+  > 只用 CocoaPods 导入应该不会引发这个问题。
+  >
+  > 用 Carthage 导入，carthage copy-frameworks 这一步不可忽略，详见 [Carthage 文档](https://github.com/carthage/carthage#if-youre-building-for-ios-tvos-or-watchos)。
+  >
+  > 如果是纯手工导入，推荐添加 carthage copy-frameworks 处理。
