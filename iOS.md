@@ -1,6 +1,6 @@
 # iOS SDK 集成说明
 
-需要 Xcode 11，SDK 支持 iOS 11+。
+需要 Xcode 11，SDK 支持 iOS 9+。
 
 ## 安装
 
